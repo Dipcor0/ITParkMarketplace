@@ -64,13 +64,21 @@ ul{
     max-width: 1050px;
     border: 1px solid red;
 }
+
+.heading-h2{
+    font-size: var(--font-h2);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-xs);
+}
+
 .heading-h3{
     font-size: var(--font-h3);
     font-weight: var(--font-weight-semibold);
     line-height: var(--line-height-sm);
 }
 .heading-h3__color-light,
-.heading-h5__color-light{
+.heading-h5__color-light,
+.heading-h2__color-light{
     color: var(--color-text);
 }
 
@@ -78,6 +86,10 @@ ul{
     font-size: var(--font-h5);
     font-weight: var(--font-weight-semibold);
     line-height: var(--line-height-lg);
+}
+
+.heading-h5_mb{
+    margin-bottom: 5px;
 }
 .font-number{
     font-family: "Space Mono";
@@ -88,6 +100,10 @@ ul{
     display: flex;
     column-gap: 12px;
     align-items: center;
+}
+
+.artist-card_background-dark{
+    background-color: var(--color-secondary);
 }
 
 .flex-cards-wrapper{
@@ -153,6 +169,15 @@ ul{
 .button_secondary{
     padding-block: 20.5px;
     font-size: var(--font-base);
+}
+
+.button__text_color-dark{
+color: var(--color-background);
+}
+
+
+.button_filled-light{
+    background-color: var(--color-text);
 }
 
 .button__icon-filled{
@@ -400,6 +425,124 @@ ul{
     height: 100px;
     position: absolute;
     top: 50%;
-    left: 50%;
+         left: 50%;
     transform: translate(-50%, -50%);
+}
+
+.discover__card{
+    overflow: hidden;
+}
+
+.discover__card-wrapper{
+    margin-top: 60px;
+}
+
+.discover__image{
+    width: 420px;
+    height: 296px;
+    object-fit: cover;
+}
+
+.discover__info{
+    background-color: var(--color-secondary);
+    padding: 20px 30px;
+}
+
+.discover__artist-info{
+    margin-top: 25px;
+}
+
+.discover__label{
+    color: var(--color-caption);
+    font-size: var(--font-caption);
+    line-height: var(--line-height-xs);
+}
+
+.discover__price{
+    color: var(--color-text);
+    line-height: var(--line-height-lg);
+}
+
+
+.discover__additional-info{
+    display: flex;
+    justify-content: space-between;
+}
+.discover__additional-info-card{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.discover__additional-info_right{
+    text-align: right;
+}
+
+.highlight{
+    background-image: url(img/highlight/mashrooms.png);
+}
+
+.highlight__info{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.highlight__artist-card{
+    padding: 11px 20px;
+    align-self: flex-start;
+    display: flex;
+    
+}
+
+.highlight__button{
+    align-self: flex-start;
+}
+
+
+.highlight__artist{
+    align-self: flex-start;
+}
+
+.highlight__info-artist{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.highlight__auction-timer{
+    background-color: hsla(0, 0%, 23%, 0.5);
+    padding: 30px;
+    color: var(--color-text);
+    /* filter: blur(4px); */
+
+}
+
+.highlight__timer{
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+.highlight__time{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.highlight__label,
+.highlight__number-label{
+    font-size: var(--color-caption);
+    line-height: var(--line-height-xs);
+}
+
+.highlight__number{
+    font-size: var(--font-h3);
+    line-height: var(--line-height-sm);
+    font-weight: var(--font-weight-bold);
+}
+
+.highlight__divider{
+    font-size: var(--font-h4);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-lg);
 }
